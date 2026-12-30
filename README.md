@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there, I'm Mohamed Hamdy 👋
 
-<!--
-**mhicairo-hue/mhicairo-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Python Developer | Cybersecurity & Cloud Enthusiast**
 
-Here are some ideas to get you started:
+I build structured Python applications, explore cybersecurity analysis and Linux environments, and continuously expand my skills in software engineering and cloud security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack & Tools
+- **Languages:** Python 3, Shell / Bash
+- **Core Concepts:** Object-Oriented Programming (OOP), File I/O, Exception Handling, JSON Data Persistence
+- **Security & Cloud:** Cybersecurity Fundamentals, Linux, Kali Linux, Google Cloud Platform (GCP)
+- **Tools:** Git, GitHub, VS Code
+
+---
+
+## 🚀 Featured Projects
+- **[python-oop-projects](https://github.com/mhicairo-hue/python-oop-projects)** — A structured collection of Python OOP projects covering Abstraction (`abc`), Class Relationships (Association, Aggregation, Composition), Error Handling, and JSON Persistence.
+- **[cs50p-final-project](https://github.com/mhicairo-hue/cs50p-final-project)** — Final project for Harvard's CS50 Introduction to Programming with Python.
+- **[cs50-cybersecurity-final-project](https://github.com/mhicairo-hue/cs50-cybersecurity-final-project)** — Technical analysis of the XZ Utils Backdoor (CVE-2024-3094).
+
+---
+
+## 📫 Connect With Me
+- **LinkedIn:** [linkedin.com/in/mh-cyber0](https://www.linkedin.com/in/mh-cyber0)
+- **Email:** mhi.cairo@gmail.com
+- **Location:** Saudi Arabia

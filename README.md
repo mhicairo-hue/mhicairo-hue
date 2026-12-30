@@ -1,6 +1,6 @@
 # Hi there, I'm Mohamed Hamdy 👋
 
-**Python Developer | Cybersecurity & Cloud Enthusiast | Mechanical Engineer**
+**Python Developer | Cybersecurity & Cloud Enthusiast**
 
 I build structured Python applications, explore cybersecurity analysis and Linux environments, and continuously expand my skills in software engineering and cloud security.
 
